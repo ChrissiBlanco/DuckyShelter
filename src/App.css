@@ -73,6 +73,7 @@
   justify-content: center;
   padding: 6rem 1.5rem 4rem;
   overflow: hidden;
+  background: var(--cream);
 }
 
 .hero-content {
@@ -262,7 +263,7 @@
 /* Adoption */
 .adoption {
   padding: 4rem 1.5rem;
-  background: var(--orange-50);
+  background: linear-gradient(180deg, var(--orange-100) 0%, var(--warm-white) 100%);
   border-top: 1px solid var(--orange-200);
 }
 
@@ -287,7 +288,7 @@
 /* Volunteer */
 .volunteer {
   padding: 4rem 1.5rem;
-  background: var(--warm-white);
+  background: var(--orange-50);
   border-top: 1px solid var(--orange-200);
 }
 
@@ -555,6 +556,7 @@
 .donate-section {
   padding: 4rem 1.5rem;
   background: linear-gradient(180deg, var(--orange-100) 0%, var(--orange-200) 100%);
+  border-top: 1px solid var(--orange-300);
 }
 
 .donate-section-inner {
@@ -578,7 +580,8 @@
 /* Contact */
 .contact {
   padding: 5rem 1.5rem;
-  background: var(--cream);
+  background: var(--warm-white);
+  border-top: 1px solid var(--orange-200);
 }
 
 .contact-inner {

@@ -2,10 +2,13 @@
   padding-top: 72px;
 }
 
+.donate-section {
+  background: linear-gradient(180deg, var(--orange-100) 0%, var(--cream) 100%);
+}
+
 .donate-hero {
   padding: 4rem 1.5rem 3rem;
   text-align: center;
-  background: linear-gradient(180deg, var(--orange-100) 0%, var(--cream) 100%);
 }
 
 .donate-hero h1 {
@@ -24,7 +27,7 @@
 .donate-content {
   max-width: 420px;
   margin: 0 auto;
-  padding: 2rem 1.5rem 4rem;
+  padding: 0 1.5rem 4rem;
 }
 
 .donate-content > p {
