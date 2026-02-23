@@ -198,26 +198,13 @@
   justify-content: center;
 }
 
-.animal-card__shape {
+.animal-card__image {
   width: 180px;
   height: 180px;
   border-radius: 50%;
-  background: linear-gradient(145deg, var(--orange-200), var(--orange-100));
-}
-
-.animal-card__shape--duck {
-  background: linear-gradient(145deg, #fbbf24, #fcd34d);
-  box-shadow: 0 12px 40px rgba(251, 191, 36, 0.35);
-}
-
-.animal-card__shape--bulldog {
-  background: linear-gradient(145deg, var(--orange-300), var(--orange-200));
+  object-fit: cover;
   box-shadow: 0 12px 40px rgba(249, 115, 22, 0.25);
-}
-
-.animal-card__shape--cat {
-  background: linear-gradient(145deg, var(--orange-400), var(--orange-300));
-  box-shadow: 0 12px 40px rgba(234, 88, 12, 0.3);
+  display: block;
 }
 
 .animal-card__content h3 {
@@ -513,7 +500,7 @@
   margin-bottom: 1.5rem;
 }
 
-.modal-detail-shape {
+.modal-detail-image {
   width: 120px;
   height: 120px;
 }

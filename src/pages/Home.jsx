@@ -1,6 +1,9 @@
 import { useState, useEffect } from 'react'
 import { useLocation, useNavigate, Link } from 'react-router-dom'
 import Header from '../components/Header'
+import duckImage from '../assets/images/ducky.jpg'
+import bulldogImage from '../assets/images/frenchie.jpg'
+import catImage from '../assets/images/munshkin.jpg'
 
 const VISIT_REASONS = [
   { id: 'adoption', label: 'Adoption visit – meet an animal you want to adopt' },
@@ -12,6 +15,7 @@ const VISIT_REASONS = [
 const ANIMAL_DETAILS = {
   duck: {
     title: 'Rubber ducks',
+    image: duckImage,
     short: 'Cheerful, bath-ready companions.',
     full: [
       'Our rubber ducks are perfect for kids and collectors. They never need feeding, just a little water and a good squeeze.',
@@ -23,6 +27,7 @@ const ANIMAL_DETAILS = {
   },
   bulldog: {
     title: 'French bulldogs',
+    image: bulldogImage,
     short: 'Loyal, compact, and full of personality.',
     full: [
       'Our French bulldogs are looking for patient families who can give them plenty of love and short, gentle walks. They thrive in moderate climates and prefer indoor living with access to a yard or regular potty breaks.',
@@ -34,6 +39,7 @@ const ANIMAL_DETAILS = {
   },
   cat: {
     title: 'Munchkin cats',
+    image: catImage,
     short: 'Short legs, big hearts.',
     full: [
       'Our munchkin cats are playful and affectionate. They may have small stature, but they have huge personalities and love to cuddle. They adapt well to apartments and get along with other pets when introduced slowly.',
@@ -129,7 +135,7 @@ export default function Home() {
             onClick={() => setDetailModal('duck')}
           >
             <div className="animal-card__visual">
-              <div className="animal-card__shape animal-card__shape--duck" />
+              <img src={ANIMAL_DETAILS.duck.image} alt="" className="animal-card__image" />
             </div>
             <div className="animal-card__content">
               <h3>Rubber ducks</h3>
@@ -145,7 +151,7 @@ export default function Home() {
             onClick={() => setDetailModal('bulldog')}
           >
             <div className="animal-card__visual">
-              <div className="animal-card__shape animal-card__shape--bulldog" />
+              <img src={ANIMAL_DETAILS.bulldog.image} alt="" className="animal-card__image" />
             </div>
             <div className="animal-card__content">
               <h3>French bulldogs</h3>
@@ -161,7 +167,7 @@ export default function Home() {
             onClick={() => setDetailModal('cat')}
           >
             <div className="animal-card__visual">
-              <div className="animal-card__shape animal-card__shape--cat" />
+              <img src={ANIMAL_DETAILS.cat.image} alt="" className="animal-card__image" />
             </div>
             <div className="animal-card__content">
               <h3>Munchkin cats</h3>
@@ -334,11 +340,10 @@ export default function Home() {
             <button type="button" className="modal-close" onClick={() => setDetailModal(null)} aria-label="Close">×</button>
             {(() => {
               const data = ANIMAL_DETAILS[detailModal]
-              const shapeClass = `animal-card__shape animal-card__shape--${detailModal} modal-detail-shape`
               return (
                 <>
                   <div className="modal-detail-visual">
-                    <div className={shapeClass} />
+                    <img src={data.image} alt="" className="animal-card__image modal-detail-image" />
                   </div>
                   <h2 id="modal-title" className="modal-title">{data.title}</h2>
                   <div className="modal-body">
